@@ -340,7 +340,7 @@
             "open_issues": 13,
             "owner": "evaera",
             "repo": "roblox-lua-promise",
-            "stars": 358,
+            "stars": 359,
             "topics": [
               "lua",
               "roblox"
@@ -617,10 +617,10 @@
             "language": "C++",
             "license": "MIT",
             "last_commit": "2026-11-27T13:18:01Z",
-            "open_issues": 1209,
+            "open_issues": 1210,
             "owner": "ocornut",
             "repo": "imgui",
-            "stars": 77275,
+            "stars": 77280,
             "topics": [
               "api",
               "cplusplus",
@@ -732,7 +732,7 @@
             "open_issues": 20,
             "owner": "evaera",
             "repo": "Cmdr",
-            "stars": 554,
+            "stars": 555,
             "topics": [
               "lua",
               "roblox"
@@ -1039,11 +1039,11 @@
                 "id": 270722949,
                 "language": "TypeScript",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-27T15:29:31Z",
-                "open_issues": 280,
+                "last_commit": "2026-11-28T09:52:43Z",
+                "open_issues": 275,
                 "owner": "lucide-icons",
                 "repo": "lucide",
-                "stars": 26046,
+                "stars": 26064,
                 "topics": [
                   "feather-icons",
                   "figma",
@@ -1169,7 +1169,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T00:32:19.278Z",
+    "last_updated": "2026-11-28T22:46:33.027Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of useful Roblox development resources for your personal and team project.",
