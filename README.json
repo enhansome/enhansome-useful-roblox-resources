@@ -435,7 +435,7 @@
             "open_issues": 171,
             "owner": "Kampfkarren",
             "repo": "Roblox",
-            "stars": 409,
+            "stars": 408,
             "topics": [
               "lua",
               "roblox"
@@ -459,7 +459,7 @@
             "open_issues": 3,
             "owner": "Sleitnick",
             "repo": "RbxCameraShaker",
-            "stars": 128,
+            "stars": 130,
             "topics": []
           },
           "first_seen": "2026-08-29T00:58:04.328Z"
@@ -620,7 +620,7 @@
             "open_issues": 1210,
             "owner": "ocornut",
             "repo": "imgui",
-            "stars": 77280,
+            "stars": 77292,
             "topics": [
               "api",
               "cplusplus",
@@ -685,7 +685,7 @@
             "open_issues": 48,
             "owner": "Sleitnick",
             "repo": "RbxUtil",
-            "stars": 481,
+            "stars": 483,
             "topics": []
           },
           "first_seen": "2026-08-29T00:58:04.328Z"
@@ -729,10 +729,10 @@
             "language": "Luau",
             "license": "MIT",
             "last_commit": "2026-11-26T14:01:35Z",
-            "open_issues": 20,
+            "open_issues": 21,
             "owner": "evaera",
             "repo": "Cmdr",
-            "stars": 555,
+            "stars": 556,
             "topics": [
               "lua",
               "roblox"
@@ -1039,11 +1039,11 @@
                 "id": 270722949,
                 "language": "TypeScript",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T09:52:43Z",
-                "open_issues": 275,
+                "last_commit": "2026-11-29T14:25:23Z",
+                "open_issues": 285,
                 "owner": "lucide-icons",
                 "repo": "lucide",
-                "stars": 26064,
+                "stars": 26093,
                 "topics": [
                   "feather-icons",
                   "figma",
@@ -1075,7 +1075,7 @@
                 "open_issues": 21,
                 "owner": "jsdotlua",
                 "repo": "react-lua",
-                "stars": 585,
+                "stars": 586,
                 "topics": [
                   "lua",
                   "react"
@@ -1169,7 +1169,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T22:46:33.027Z",
+    "last_updated": "2026-11-29T23:07:06.668Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of useful Roblox development resources for your personal and team project.",
